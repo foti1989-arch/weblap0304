@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  color:black;
+  font-family: system-ui;
+  font-size: 13px;
+}
+body{
+  background: url('../images/bg-arcade.jpg') center no-repeat fixed;
+  background-size: cover;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:"wdth" 100;
+}
+
+
+.container{
+  max-width: 1400px;
+  width: 95%;
+  background: white;
+  margin:0 auto;
+  border-radius: 10px;
+}
+
+.header {
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.header label span{
+  height: 1px;
+  background: black;
+  margin:5px;
+  width:20px;
+  display: block;
+
+}
+.header input{
+  display: none;
+}
+.header label{
+  border: 1px solid black;
+  border-radius: 5px;
+  display: block;
+  float:right;
+  margin: 5px 5px 5px 0;
+}
+.header .logo{
+  margin-top: 5px;
+  float:left;
+  display: block;
+  width: 80%;
+}
+
+.header::after {
+  content: "";
+  clear: both;
+  display: table;
+  box-shadow: 0 1px 0 0 ;
+}
+
+
+ul{
+  display: none;
+}
+
+.header input:checked ~ ul{display: block;}
+.header input:checked ~ label span:first-child{
+  transform: translateY(6px) rotate(45deg);
+}
+.header input:checked ~ label span:last-child{
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+.header input:checked ~ label span:nth-child(2){
+  opacity: 0;
+}
+
+.content{
+    max-width: 1400px;
+  width: 95%;
+  background: white;
+  margin:0 auto;
+  border-radius: 10px;
+}
+
+.content .box ~ .cabinets {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.content .box ~ h4 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.content .box ~ p{
+    font-size: 10px;
+    margin: 10px 0 10px 0;
+}
+
+.gomb1{
+    display: inline-block;
+    background: #5b4cff;
+    color:white;
+    padding: 10px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    margin: 0 0 10px 0;
+}
+
+.gomb2{
+    display: inline-block;
+    background: #e3e2eb;
+    color:rgb(0, 0, 0);
+    padding: 10px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 10px;
+    margin: 0 0 20px 0;
+}
+
+.content .box ~ .controller {
+    max-width: 100%;
+    border-radius: 10px;
+    border-style: ridge;
+}
+
+.content .box ~ .dice {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.content .box ~ h6{
+  margin-top: 10px;
+}
+
+.content .box ~ li{
+  padding:0 0 10px 0 ;
+  margin:0 0 0 10px;
+  font-size: 10px;
+}
